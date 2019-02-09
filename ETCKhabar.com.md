@@ -1,0 +1,3 @@
+[ETCKhabar.com](https://etckhabar.com) Latest India News in Hindi, India Breaking News in Hindi. Trending News in Hindi, Today news in Hindi, हिंदी न्यूज़ from India and around the world. Read Latest News in Hindi &amp; Breaking News in Hindi on Politics, Sports, Entertainment &amp; Bollywood, Business, Technology, Health &amp; Lifestyle Exclusively from ETC Khabar.
+
+[ETC Khabar](https://etckhabar.com) is a Hindi News Portal published by ETC Digital Medi.[2][3] It was founded in 2018 by Editors [Ravi Shankar Yadav](https://www.facebook.com/RaviSYSpeaks), Akhil Pandey and Rajesh Kumar Srivastava. It has also started publishing Hindi News & Current Affair content.
